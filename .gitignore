@@ -9,6 +9,9 @@
 *.tfstate.*
 *.tfstate.backup
 
+**/.terraform/*
+.terraform/
+
 # Crash log files
 crash.log
 crash.*.log
